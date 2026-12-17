@@ -1,0 +1,17 @@
+*/* CPU_FLAGS_X86: aes avx avx2 bmi1 bmi2 f16c fma3 mmx mmxext pclmul popcnt rdrand sha sse sse2 sse3 sse4_1 sse4_2 sse4a ssse3 vpclmulqdq
+
+*/* USE: -a52 -aac acl acpi alsa -avif bluetooth branding bzip2 cairo -cdda -cdr cet crypt -cups dbus dri -dts dvd -dvdr elogind -encode exif -flac fontconfig gdbm gif gpm gtk gui iconv icu -ipv6 jpeg jpegxl lcms libnotify libtirpc -mad mng mp3 mp4 -mpeg ncurses nls nvidia -ogg opengl openmp pam pango pcre -pdf pipewire png policykit -ppds pulseaudio qml qt6 readline screencast sdl seccomp sound spell ssl startup-notification svg -tiff truetype udev udisks unicode upower usb vdpau -vorbis vulkan wayland -webp wxwidgets -x264 xattr xcb xft xml xv zlib
+
+app-admin/sudo -sendmail
+app-editors/vim -X -crypt -gpm -sound -wayland -pango
+dev-db/postgresql -server -ssl
+dev-lang/php bcmath pdo postgres sqlite pcntl curl soap xml -apache2 -fpm -spell -avif -ipv6 -nls -webp -gdbm -png -gd -jpeg -session
+gnome-base/gvfs -archive -bluray -fuse -gnome-online-accounts
+media-libs/libbluray aacs bdplus java utils
+media-video/ffmpeg bluray -dav1d fdk -gnutls lame nvenc vdpau -vorbis -webp -x264
+media-video/handbrake fdk -gui nvdec nvenc
+media-video/makemkv java gui
+media-video/mediainfo -wxwidgets
+media-video/mpv bluray -cdda -curl vdpau
+sys-libs/zlib minizip
+sys-process/nvtop -amdgpu -intel nvidia
