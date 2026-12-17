@@ -1,0 +1,26 @@
+HISTCONTROL='ignoredups'
+HISTSIZE='-1'
+HISTTIMEFORMAT='%F %T '
+PROMPT_COMMAND='history -a'
+alias df='df -h -T -x tmpfs'
+alias dispatch-conf='doas dispatch-conf'
+alias duf='duf -hide-fs devtmpfs,tmpfs,efivarfs'
+alias egrep='grep -E --color=auto'
+alias emerge='doas emerge'
+alias fgrep='fgrep --color=auto'
+alias grep='grep --color=auto'
+alias ll='ls -alhF --color=auto'
+alias ls='ls -F --color=auto'
+alias umount='doas umount'
+alias poweroff='doas poweroff'
+alias reboot='doas reboot'
+export DISPLAY=':0'
+export EDITOR='vim'
+export EIX_LIMIT=0
+export EIX_LIMIT_COMPACT=0
+export LESS='--ignore-case --quit-if-one-screen'
+export MANPAGER='less -R --use-color -Dd+r -Du+b'
+export PAGER=less
+export PATH="${PATH}:~/bin/:/home/steve/bin/"
+shopt -s histappend
+source ~/.bashrc.prompt
