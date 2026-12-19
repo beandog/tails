@@ -1,3 +1,4 @@
+<=sys-fs/ncdu-2.0.0
 app-admin/doas
 app-alternatives/awk
 app-editors/vim
@@ -22,9 +23,7 @@ sys-apps/fd
 sys-apps/gptfdisk
 sys-apps/mlocate
 sys-apps/renameutils
-sys-fs/btrfs-progs
 sys-fs/genfstab
-sys-fs/ncdu
 sys-fs/xfsprogs
 sys-libs/gpm
 sys-process/htop
