@@ -19,8 +19,12 @@ export EDITOR='vim'
 export EIX_LIMIT=0
 export EIX_LIMIT_COMPACT=0
 export LESS='--ignore-case --quit-if-one-screen'
+# export LIBAACS_PATH=libmmbd
+# export LIBBDPLUS_PATH=libmmbd
 export MANPAGER='less -R --use-color -Dd+r -Du+b'
 export PAGER=less
-export PATH="${PATH}:~/bin/:/home/steve/bin/"
+export PATH="${PATH}:~/bin"
+export PGDATABASE=dvds
+export PGUSER=steve
 shopt -s histappend
 source ~/.bashrc.prompt
