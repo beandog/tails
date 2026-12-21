@@ -1,0 +1,22 @@
+app-editors/vim -X -crypt -pango -sound -wayland
+dev-db/postgresql -ssl
+dev-lang/php bcmath -jpeg pcntl pdo -png postgres sqlite
+gnome-base/gvfs -archive -fuse
+media-libs/libbluray java utils
+media-video/ffmpeg -bzip2 -chromaprint -fribidi -gnutls libass -lzma -opencl -openssl -openmpt -srt -truetype -xml -zimg -zlib -zvbi
+media-video/makemkv java
+media-video/mediainfo -wxwidgets
+media-video/mpv -lua
+sys-boot/grub -device-mapper
+sys-fs/btrfs-progs -convert -man
+sys-kernel/installkernel dracut grub
+sys-process/nvtop -amdgpu -intel nvidia
+
+# desktop
+# media-video/handbrake gui
+# media-video/makemkv gui
+# sys-boot/grub branding fonts sdl themes
+
+# headless
+# app-eselect/eselect-php fpm
+# dev-lang/php fpm
